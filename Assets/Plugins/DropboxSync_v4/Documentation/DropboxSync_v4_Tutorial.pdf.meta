@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d73daa1b285771829802e928864b1384
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120529
+  packageName: DropboxSync - upload and download files from Dropbox
+  packageVersion: 4.2.2
+  assetPath: Assets/DropboxSync_v4/Documentation/DropboxSync_v4_Tutorial.pdf
+  uploadId: 548737

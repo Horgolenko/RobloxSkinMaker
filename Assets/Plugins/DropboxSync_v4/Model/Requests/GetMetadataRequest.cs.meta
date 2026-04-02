@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3db830220cc2a463f884a1403e46046c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120529
+  packageName: DropboxSync - upload and download files from Dropbox
+  packageVersion: 4.2.2
+  assetPath: Assets/DropboxSync_v4/Model/Requests/GetMetadataRequest.cs
+  uploadId: 548737

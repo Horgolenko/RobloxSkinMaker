@@ -1,0 +1,9 @@
+<svg height="100" width="100">
+  <defs>
+    <linearGradient id="grad1" x1="0" y1="0" x2="100%" y2="100%" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7ae4be" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#11aba0" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#grad1)" />
+</svg>

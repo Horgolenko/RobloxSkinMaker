@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 29410d8ec89ed4ef086e9c4923a215fb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120529
+  packageName: DropboxSync - upload and download files from Dropbox
+  packageVersion: 4.2.2
+  assetPath: Assets/DropboxSync_v4/UI/TransferManagerWidget/DownloadTransferRow.prefab
+  uploadId: 548737

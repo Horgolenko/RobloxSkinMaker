@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 710a293afd03e4088a5578a1dcb11dbc
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120529
+  packageName: DropboxSync - upload and download files from Dropbox
+  packageVersion: 4.2.2
+  assetPath: Assets/DropboxSync_v4/Documentation/changelog.txt
+  uploadId: 548737

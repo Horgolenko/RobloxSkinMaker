@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f4e349756d62d463581a45d65c32044a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120529
+  packageName: DropboxSync - upload and download files from Dropbox
+  packageVersion: 4.2.2
+  assetPath: Assets/DropboxSync_v4/Exceptions/DropboxNotAuthenticatedException.cs
+  uploadId: 548737
